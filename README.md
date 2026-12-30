@@ -24,16 +24,18 @@ We implement and evaluate models across **three classification tasks**:
 - Explore both **IID** and **Non-IID** data distributions in the context of federated learning.
 
 ---
-## 📝 Related Publication
+## Related Publication
 
-This repository accompanies the following manuscript, which presents the full methodology and experimental evaluation:
+This repository provides centralized comparative baselines supporting the same peer-reviewed federated intrusion detection study:
 
-“**A Novel Intrusion Detection System for Dew Computing Environments Based on an Enhanced Federated Deep Learning Model**”
-([Alireza Fadaei](https://arfadaei.ir), [Assoc. Prof. Dr. Behrang Barekatain](https://ca.linkedin.com/in/behrang-barekatain), 2025)
+**Fadaei, A., & Barekatain, B. (2026).** A Novel Intrusion Detection System for Dew Computing Environments Based on an Enhanced Federated Deep Learning Model. *The Journal of Supercomputing*, 82, Article 172.
 
-📄 [Download Manuscript (PDF)](https://arfadaei.ir/assets/pdf/A%20Novel%20Intrusion%20Detection%20System%20for%20Dew%20Computing%20Environments%20-%20Manuscript.pdf)
+[Published article (DOI)](https://doi.org/10.1007/s11227-026-08314-x) · [Federated implementation](https://github.com/Aliz-f/edge-web-attack-detection-federated).
 
-Please cite this work if you use the code or results.
+Published 15-class classification accuracy: 97.01% centralized and 96.67% federated, under the study's evaluation conditions. This repository is complementary baseline code, not a separate publication.
+
+Please cite the published article if you use the associated research code or results.
+
 ---
 
 ## 📂 Dataset
